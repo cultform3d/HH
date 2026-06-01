@@ -184,7 +184,7 @@ export default function CULTFORMPresentation() {
               01
             </span>
             <h1 className="text-[15vw] md:text-[12vw] lg:text-[11vw] font-semibold tracking-[-0.03em] leading-none mb-8 md:mb-12">
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-foreground to-foreground/70" style="letter-spacing: .97rem;">CULTFORM</span>
+              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-foreground to-foreground/70 tracking-[0.5rem]">CULTFORM</span>
             </h1>
           </div>
           <div className="max-w-3xl lg:max-w-4xl flex flex-col items-center">
@@ -255,11 +255,24 @@ export default function CULTFORMPresentation() {
               </div>
             </div>
 
-            <div className="w-full lg:w-2/3 group relative p-8 md:p-12 lg:p-16 border border-foreground/10 bg-neon-orange/5 hover:bg-neon-orange/10 border-neon-orange/20 hover:border-neon-orange/50 transition-colors duration-500 rounded-2xl">
-              <div className="absolute top-0 left-0 w-16 h-1 bg-neon-orange rounded-tl-2xl" />
-              <p className="text-lg md:text-xl lg:text-2xl leading-relaxed">
-                <span className="text-neon-orange font-semibold">Пассивный доход</span> на весь срок действия контракта с клиентом
-              </p>
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
+              <div className="group relative p-8 md:p-12 lg:p-16 border border-foreground/10 bg-neon-orange/5 hover:bg-neon-orange/10 border-neon-orange/20 hover:border-neon-orange/50 transition-colors duration-500 rounded-2xl">
+                <div className="absolute top-0 left-0 w-16 h-1 bg-neon-orange rounded-tl-2xl" />
+                <p className="text-lg md:text-xl lg:text-2xl leading-relaxed">
+                  <span className="text-neon-orange font-semibold">Пассивный доход</span>{" "}
+                  на весь срок действия контракта с клиентом
+                </p>
+              </div>
+
+              <div className="group relative p-8 md:p-12 lg:p-16 border border-foreground/10 bg-neon-blue/5 hover:bg-neon-blue/10 border-neon-blue/20 hover:border-neon-blue/50 transition-colors duration-500 rounded-2xl">
+                <div className="absolute top-0 left-0 w-16 h-1 bg-neon-blue rounded-tl-2xl" />
+                <p className="text-lg md:text-xl lg:text-2xl leading-relaxed">
+                  Возможно совмещение с другими видами деятельности, допустима{" "}
+                  <span className="text-neon-blue font-semibold">
+                    частичная занятость
+                  </span>
+                </p>
+              </div>
             </div>
           </div>
         </div>
